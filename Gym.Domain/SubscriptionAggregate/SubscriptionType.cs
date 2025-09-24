@@ -1,0 +1,10 @@
+﻿using Ardalis.SmartEnum;
+
+namespace Gym.Domain;
+
+public class SubscriptionType(string name, int value) : SmartEnum<SubscriptionType>(name, value)
+{
+    public static readonly SubscriptionType Free = new SubscriptionType(nameof(Free), 0);
+    public static readonly SubscriptionType Starter = new SubscriptionType(nameof(Starter), 1);
+    public static readonly SubscriptionType Pro = new SubscriptionType(nameof(Pro), 2);
+}
